@@ -3,7 +3,7 @@ import { Document, pdfjs } from "react-pdf"
 import FittedPage, {type LaserPosition} from "../common/FittedPage";
 
 pdfjs.GlobalWorkerOptions.workerSrc = new URL(
-    "pdfjs-dist/build/pdf.worker.min.mjs",
+    "pdfjs-dist/legacy/build/pdf.worker.min.mjs",
     import.meta.url
 ).toString();
 
@@ -44,7 +44,7 @@ function Viewer() {
     return (
         <div style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100vh", background: "black", overflow: "hidden", margin: "auto" }}>
             {file && (
-                <Document file={file} loading={null}>
+                <Document file={file} loading={null} suspense={false}>
                     <FittedPage pageNumber={page} laser={laser} />
                 </Document>
             )}

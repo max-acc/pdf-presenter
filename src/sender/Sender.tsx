@@ -293,6 +293,7 @@ function Sender() {
                                 <Document
                                     file={file}
                                     loading={null}
+                                    suspense={false}
                                     onLoadSuccess={({ numPages }) => setNumPages(numPages)}
                                     onLoadError={() => setSnackbar(`"${file.name}" could not be opened.`)}>
                                     <FittedPage
@@ -328,7 +329,7 @@ function Sender() {
                             <h2 className={"card-label"}>Next slide</h2>
                             <div className={"slide-surface"}>
                                 {file && page < numPages && (
-                                    <Document file={file} loading={null}>
+                                    <Document file={file} loading={null} suspense={false}>
                                         <FittedPage pageNumber={page + 1} />
                                     </Document>
                                 )}
