@@ -45,6 +45,8 @@ slide to the control panel.
 
 ## Usage
 
+The application needs a current browser: at least Chrome 125 or Safari 18.
+
 A deployment of the application is available on 
 [GitHub Pages](https://max-acc.github.io/pdf-presenter/). However if you would like to deploy it locally, instructions
 are provided [below](#local-deployment).
@@ -122,4 +124,4 @@ To run the project locally, download this repository and build it yourself:
 Browser.
 
 > [!IMPORTANT]
-> You need `Node.js` and `npm` installed.
+> You need `Node.js` (22.22 or newer) and `npm` installed.
